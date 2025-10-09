@@ -1,17 +1,17 @@
-Hi, I'm Gia Le! 👋
+# Hi, I'm Gia Le! 👋
 
 I'm a Multimedia Design student passionate about bringing ideas to life through compelling visuals. I believe that great design is not just about aesthetics, but about telling a story and creating meaningful connections.
 
-- 🎓 **Studying:** Bachelor of Multimedia Design
-- 🎨 **Focusing on:** Illustration & Creative Design
-- 🌱 **Currently exploring:** The world of UI/UX to build intuitive and beautiful user experiences.
--  portfolio **View my work:** [Link to your Behance, Dribbble, or Portfolio Website]
+🎓 **Studying:** Bachelor of Multimedia Design <br>
+🎨 **Focusing on:** Illustration & Creative Design <br>
+🌱 **Currently exploring:** The world of UI/UX to build intuitive and beautiful user experiences.
+
 
 ---
 
-**Let's Connect:**
+## **Let's Connect:**
 
-[📷 Instagram](your-instagram-link) | [📫 Email](mailto:your-email-address)
+[📷 Instagram](your-instagram-link) | [📫 Email](n23dcpt087@student.ptithcm.edu.vn)
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/https://www.instagram.com/lgl.eeeeee/) [![TikTok](https://img.shields.io/badge/TikTok-%23000000.svg?logo=TikTok&logoColor=white)](https://tiktok.com/@https://www.tiktok.com/@panhmi.muiot) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:lele.020605@gmail.com) 
 
